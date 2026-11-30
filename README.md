@@ -6,7 +6,7 @@
 [![License: MIT OR Apache-2.0](https://img.shields.io/crates/l/etc-passwd.svg?style=flat-square)](#license)
 [![crates.io](https://img.shields.io/crates/v/etc-passwd.svg?logo=rust&style=flat-square)](https://crates.io/crates/etc-passwd)
 [![docs.rs](https://img.shields.io/docsrs/etc-passwd.svg?logo=docs.rs&style=flat-square)](https://docs.rs/etc-passwd)
-[![Rust: ^1.74.1](https://img.shields.io/badge/rust-^1.74.1-93450a.svg?logo=rust&style=flat-square)](https://doc.rust-lang.org/cargo/reference/manifest.html#the-rust-version-field)
+[![Rust: ^1.74.1](https://img.shields.io/badge/rust-%5E1.74.1-93450a.svg?logo=rust&style=flat-square)](https://doc.rust-lang.org/cargo/reference/manifest.html#the-rust-version-field)
 [![GitHub Actions: CI](https://img.shields.io/github/actions/workflow/status/gifnksm/etc-passwd/ci.yml.svg?label=CI&logo=github&style=flat-square)](https://github.com/gifnksm/etc-passwd/actions/workflows/ci.yml)
 [![Codecov](https://img.shields.io/codecov/c/github/gifnksm/etc-passwd.svg?label=codecov&logo=codecov&style=flat-square)](https://codecov.io/gh/gifnksm/etc-passwd)
 <!-- cargo-sync-rdme ]] -->
